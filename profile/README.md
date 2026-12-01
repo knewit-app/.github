@@ -1,54 +1,80 @@
-# knewit
+<div align="center">
 
-> 개인 카페의 단골 유치를 위한 커피 구독권 관리 서비스
+<img alt="knewit" src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/cover.png" width="100%" />
 
-<img alt="knewit" src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/cover.png" />
+### 개인 카페의 단골 유치를 위한 커피 구독권 관리 서비스
 
-카드를 한 번 연결하면 결제내역이 방문 기록으로 바뀌고, 그 기록으로 취향에 맞는 가게를 추천합니다. 자주 가는 개인 카페에는 한 달 구독권을 제안해, 손님은 매일의 커피 값을 줄이고 카페는 한 달 치 매출을 미리 확보합니다.
+카드를 한 번 연결하면 결제내역이 방문 기록으로 바뀌고, 그 기록으로 취향에 맞는 가게를 추천합니다.<br />
+자주 가는 개인 카페에는 한 달 구독권을 제안해, 손님은 매일의 커피 값을 줄이고 카페는 한 달 치 매출을 미리 확보합니다.
 
-<img alt="서비스 방향성" src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/direction.png" />
+<a href="https://knewit.kr"><img src="https://img.shields.io/badge/knewit.kr-3D5AFE?style=for-the-badge&logoColor=white" alt="knewit.kr" /></a>
+
+<br /><br />
+
+<img alt="서비스 방향성" src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/direction.png" width="100%" />
+
+<br /><br />
 
 ## 주요 화면
 
 <table>
+  <tr><th colspan="4">발견하기</th></tr>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/screen-card.png" width="180" alt="카드 연결" /><br />카드 연결</td>
-    <td align="center"><img src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/screen-home.png" width="180" alt="추천 받기" /><br />추천 받기</td>
-    <td align="center"><img src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/screen-detail.png" width="180" alt="장소 자세히 보기" /><br />장소 자세히 보기</td>
-    <td align="center"><img src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/screen-friend.png" width="180" alt="친구가 간 곳" /><br />친구가 간 곳</td>
+    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/screen-card.png" width="180" alt="카드 연결" /><br /><sub><b>카드 연결</b></sub></td>
+    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/screen-home.png" width="180" alt="추천 받기" /><br /><sub><b>추천 받기</b></sub></td>
+    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/screen-detail.png" width="180" alt="장소 자세히 보기" /><br /><sub><b>장소 자세히 보기</b></sub></td>
+    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/screen-friend.png" width="180" alt="친구가 간 곳" /><br /><sub><b>친구가 간 곳</b></sub></td>
   </tr>
+  <tr><th colspan="4">구독하기</th></tr>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/screen-saved.png" width="180" alt="내 장소" /><br />내 장소</td>
-    <td align="center"><img src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/screen-offer.png" width="180" alt="구독 제안" /><br />구독 제안</td>
-    <td align="center"><img src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/screen-start.png" width="180" alt="구독 시작" /><br />구독 시작</td>
-    <td align="center"><img src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/screen-pass.png" width="180" alt="구독권 사용" /><br />구독권 사용</td>
+    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/screen-saved.png" width="180" alt="내 장소" /><br /><sub><b>내 장소</b></sub></td>
+    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/screen-offer.png" width="180" alt="구독 제안" /><br /><sub><b>구독 제안</b></sub></td>
+    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/screen-start.png" width="180" alt="구독 시작" /><br /><sub><b>구독 시작</b></sub></td>
+    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/screen-pass.png" width="180" alt="구독권 사용" /><br /><sub><b>구독권 사용</b></sub></td>
   </tr>
 </table>
+
+<br />
+
+## Tech Stack
+
+<img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=white" alt="React Native" />
+<img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<br />
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<br />
+<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+
+<br /><br />
 
 ## Repositories
 
 | Repository | 설명 | 스택 |
-| --- | --- | --- |
+| :---: | :---: | :---: |
 | [`knewit-fe`](https://github.com/knewit-app/knewit-fe) | 모바일 앱 | React Native, TypeScript |
 | [`knewit-be`](https://github.com/knewit-app/knewit-be) | API 서버 | Spring Boot, Kotlin |
-| [`knewit-web`](https://github.com/knewit-app/knewit-web) | 홈페이지 (knewit.kr) | |
+| [`knewit-web`](https://github.com/knewit-app/knewit-web) | 홈페이지 ([knewit.kr](https://knewit.kr)) | |
 | [`capstone-docs`](https://github.com/knewit-app/capstone-docs) | 캡스톤 과제 제출물 | |
 
-## Tech Stack
-
-- **FE**: React Native, Expo, TypeScript
-- **BE**: Kotlin, Spring Boot, PostgreSQL
-- **Infra**: AWS, Docker, GitHub Actions
-
-## For Contributors
-
-- 기여 가이드: [CONTRIBUTING.md](https://github.com/knewit-app/.github/blob/main/CONTRIBUTING.md)
-- 이슈와 PR 템플릿은 org 공통 템플릿([`.github`](https://github.com/knewit-app/.github))을 따릅니다.
+<br />
 
 ## Team
 
-| 이름 | 역할 | GitHub |
-| --- | --- | --- |
-| 손하늘 | PM, Plan, UI/UX, FE | [@maetelson](https://github.com/maetelson) |
-| 민지인 | BE | [@jxxxxxn](https://github.com/jxxxxxn) |
-| 김겨레 | BE | [@gyesswhat](https://github.com/gyesswhat) |
+<table>
+  <tr>
+    <td align="center" width="180"><a href="https://github.com/maetelson"><img src="https://github.com/maetelson.png?size=160" width="96" alt="손하늘" /><br /><b>손하늘</b></a><br /><sub>PM, Plan, UI/UX, FE</sub></td>
+    <td align="center" width="180"><a href="https://github.com/jxxxxxn"><img src="https://github.com/jxxxxxn.png?size=160" width="96" alt="민지인" /><br /><b>민지인</b></a><br /><sub>BE</sub></td>
+    <td align="center" width="180"><a href="https://github.com/gyesswhat"><img src="https://github.com/gyesswhat.png?size=160" width="96" alt="김겨레" /><br /><b>김겨레</b></a><br /><sub>BE</sub></td>
+  </tr>
+</table>
+
+<br />
+
+<sub>기여 가이드는 <a href="https://github.com/knewit-app/.github/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a>를 참고하고, 이슈와 PR은 org 공통 템플릿을 따릅니다.</sub>
+
+</div>
