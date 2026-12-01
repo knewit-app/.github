@@ -7,11 +7,9 @@
 카드를 한 번 연결하면 결제내역이 방문 기록으로 바뀌고, 그 기록으로 취향에 맞는 가게를 추천합니다.<br />
 자주 가는 개인 카페에는 한 달 구독권을 제안해, 손님은 매일의 커피 값을 줄이고 카페는 한 달 치 매출을 미리 확보합니다.
 
-<img src="https://img.shields.io/badge/2026-%EB%AA%A8%EB%91%90%EC%9D%98%EC%B0%BD%EC%97%85%202%EA%B8%B0%201ROUND%20%EC%A7%84%EC%B6%9C-CDFF3F?style=for-the-badge&labelColor=14152B" alt="2026 모두의창업 2기 1ROUND 진출" />
-<img src="https://img.shields.io/badge/2026-ICT%C2%B7SW%20%EC%97%AC%EC%84%B1%EC%B0%BD%EC%97%85%EA%B3%B5%EB%AA%A8%EC%A0%84%20%EC%9A%B0%EC%88%98%EC%83%81-CDFF3F?style=for-the-badge&labelColor=14152B" alt="2026 ICT·SW 여성창업공모전 우수상" />
-<img src="https://img.shields.io/badge/2026-EWHA%20%EC%B0%BD%EC%97%85%EB%8F%99%EC%95%84%EB%A6%AC%20ORDA%20%EC%84%A0%EC%A0%95-CDFF3F?style=for-the-badge&labelColor=14152B" alt="2026 EWHA 창업동아리 ORDA 선정" />
-
 <a href="https://knewit.kr"><img src="https://img.shields.io/badge/knewit.kr-3D5AFE?style=for-the-badge&logoColor=white" alt="knewit.kr" /></a>
+
+<sub><b>2026</b> 모두의창업 2기 1ROUND 진출 &nbsp;&nbsp;|&nbsp;&nbsp; <b>2026</b> ICT·SW 여성창업공모전 우수상 &nbsp;&nbsp;|&nbsp;&nbsp; <b>2026</b> EWHA 창업동아리 ORDA 선정</sub>
 
 <br /><br />
 
