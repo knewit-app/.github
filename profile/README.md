@@ -10,11 +10,20 @@
 
 ## 주요 화면
 
-<img alt="추천 받기" src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/ui-recommend.png" />
-<img alt="장소 자세히 보기" src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/ui-place.png" />
-<img alt="친구가 간 곳 보기" src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/ui-friend.png" />
-<img alt="카페 구독 시작하기" src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/ui-subscribe.png" />
-<img alt="구독권 사용하기" src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/ui-pass.png" />
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/screen-card.png" width="180" alt="카드 연결" /><br />카드 연결</td>
+    <td align="center"><img src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/screen-home.png" width="180" alt="추천 받기" /><br />추천 받기</td>
+    <td align="center"><img src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/screen-detail.png" width="180" alt="장소 자세히 보기" /><br />장소 자세히 보기</td>
+    <td align="center"><img src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/screen-friend.png" width="180" alt="친구가 간 곳" /><br />친구가 간 곳</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/screen-saved.png" width="180" alt="내 장소" /><br />내 장소</td>
+    <td align="center"><img src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/screen-offer.png" width="180" alt="구독 제안" /><br />구독 제안</td>
+    <td align="center"><img src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/screen-start.png" width="180" alt="구독 시작" /><br />구독 시작</td>
+    <td align="center"><img src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/screen-pass.png" width="180" alt="구독권 사용" /><br />구독권 사용</td>
+  </tr>
+</table>
 
 ## Repositories
 
