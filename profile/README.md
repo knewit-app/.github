@@ -1,33 +1,40 @@
-# 💫 knewit
+# knewit
 
-> 카드 결제 기반 자동 방문 기록·장소 추천 서비스
+> 개인 카페의 단골 유치를 위한 커피 구독권 관리 서비스
 
-저장한 장소의 30%도 가보지 못하고, 광고에 오염된 리뷰는 믿지 못해 매번 처음부터 다시 검색하는 2030 소비자를 위한 서비스입니다. 카드를 한 번 연동하면 결제 내역이 실제 방문·재방문 기록으로 자동 전환되어 기록하는 수고 없이 개인의 장소 취향이 쌓이고, 그 기록을 근거로 다시 갈 만한 곳(KNEW IT)과 취향에 맞는 새로운 곳(NEW IT)을 추천합니다. 
+<img alt="knewit" src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/cover.png" />
 
+카드를 한 번 연결하면 결제내역이 방문 기록으로 바뀌고, 그 기록으로 취향에 맞는 가게를 추천합니다. 자주 가는 개인 카페에는 한 달 구독권을 제안해, 손님은 매일의 커피 값을 줄이고 카페는 한 달 치 매출을 미리 확보합니다.
 
-<img width="1920" height="1080" alt="header" src="https://github.com/user-attachments/assets/f669af0e-1e8b-4fb6-867b-9097101dac54" />
+<img alt="서비스 방향성" src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/direction.png" />
 
+## 주요 화면
+
+<img alt="추천 받기" src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/ui-recommend.png" />
+<img alt="장소 자세히 보기" src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/ui-place.png" />
+<img alt="친구가 간 곳 보기" src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/ui-friend.png" />
+<img alt="카페 구독 시작하기" src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/ui-subscribe.png" />
+<img alt="구독권 사용하기" src="https://raw.githubusercontent.com/knewit-app/.github/main/profile/assets/ui-pass.png" />
 
 ## Repositories
 
 | Repository | 설명 | 스택 |
 | --- | --- | --- |
-| [`knewit-fe`](https://github.com/knewit-app/knewit-fe) | 모바일 클라이언트 | React Native · TypeScript |
-| [`knewit-be`](https://github.com/knewit-app/knewit-be) | API 서버 | Spring Boot · Kotlin · Python |
-| [`.github`](https://github.com/knewit-app/.github) | org 공통 템플릿 · 기여 가이드 | — |
-| [`capstone-docs`](https://github.com/knewit-app/capstone-docs) | 캡스톤 과제 제출 | — |
+| [`knewit-fe`](https://github.com/knewit-app/knewit-fe) | 모바일 앱 | React Native, TypeScript |
+| [`knewit-be`](https://github.com/knewit-app/knewit-be) | API 서버 | Spring Boot, Kotlin |
+| [`knewit-web`](https://github.com/knewit-app/knewit-web) | 홈페이지 (knewit.kr) | |
+| [`capstone-docs`](https://github.com/knewit-app/capstone-docs) | 캡스톤 과제 제출물 | |
 
 ## Tech Stack
 
-- **FE** — React Native · TypeScript
-- **BE** — Spring Boot · Kotlin · Python
-- **Infra** — AWS · Docker · GitHub Actions
+- **FE**: React Native, Expo, TypeScript
+- **BE**: Kotlin, Spring Boot, PostgreSQL
+- **Infra**: AWS, Docker, GitHub Actions
 
 ## For Contributors
 
 - 기여 가이드: [CONTRIBUTING.md](https://github.com/knewit-app/.github/blob/main/CONTRIBUTING.md)
-- 이슈·PR 템플릿은 org 공통 템플릿([`.github`](https://github.com/knewit-app/.github))을 따릅니다.
-- 각 레포는 필요에 따라 자체 템플릿으로 override 할 수 있습니다.
+- 이슈와 PR 템플릿은 org 공통 템플릿([`.github`](https://github.com/knewit-app/.github))을 따릅니다.
 
 ## Team
 
@@ -36,7 +43,3 @@
 | 손하늘 | PM, Plan, UI/UX, FE | [@maetelson](https://github.com/maetelson) |
 | 민지인 | BE | [@jxxxxxn](https://github.com/jxxxxxn) |
 | 김겨레 | BE | [@gyesswhat](https://github.com/gyesswhat) |
-
-## Contact
-
-<이메일 / 디스코드 / 문의 채널>
