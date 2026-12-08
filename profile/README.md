@@ -7,7 +7,7 @@
 카드를 한 번 연결하면 결제내역이 방문 기록으로 바뀌고, 그 기록으로 취향에 맞는 가게를 추천합니다.<br />
 자주 가는 개인 카페에는 한 달 구독권을 제안해, 손님은 매일의 커피 값을 줄이고 카페는 한 달 치 매출을 미리 확보합니다.
 
-<sub><b>2026</b> 모두의창업 2기 1ROUND 진출 &nbsp;&nbsp;|&nbsp;&nbsp; <b>2026</b> 이화여대 캡스톤디자인 경진대회 창업아이디어 부문 은상 &nbsp;&nbsp;|&nbsp;&nbsp; <b>2026</b> ICT·SW 여성창업공모전 우수상 &nbsp;&nbsp;|&nbsp;&nbsp; <b>2026</b> EWHA 창업동아리 ORDA 선정</sub>
+<sub><b>2026</b> 모두의창업 2기 1ROUND 진출 &nbsp;&nbsp;|&nbsp;&nbsp; <b>2026</b> EWHA 캡스톤디자인 경진대회 창업아이디어 부문 은상<br /><b>2026</b> ICT·SW 여성창업공모전 우수상 &nbsp;&nbsp;|&nbsp;&nbsp; <b>2026</b> EWHA 창업동아리 ORDA 선정</sub>
 
 <a href="https://knewit.kr"><img src="https://img.shields.io/badge/knewit.kr-3D5AFE?style=for-the-badge&logoColor=white" alt="knewit.kr" /></a>
 <a href="https://knewit-preview.pages.dev/"><img src="https://img.shields.io/badge/%EC%8B%9C%EC%97%B0%EC%9A%A9%20%EC%9B%B9%EC%95%B1%20%EC%B2%B4%ED%97%98%ED%95%98%EA%B8%B0-00C853?style=for-the-badge&logoColor=white" alt="시연용 웹앱 체험하기" /></a>
